@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kilian Le Goueze - E-Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2b4c7e;
+            --secondary-color: #4a7bb0;
+            --accent-color: #e0f0ff;
+            --text-color: #2d3748;
+            --bg-color: #f7fafc;
+            --card-bg: #ffffff;
+            --border-radius: 8px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .about-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .about-container {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--secondary-color);
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        .card ul {
+            list-style-type: none;
+        }
+
+        .card ul li {
+            margin-bottom: 6px;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        .card ul li::before {
+            content: "•";
+            color: var(--secondary-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .btn-cv {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: var(--border-radius);
+            font-weight: bold;
+            transition: background-color 0.2s;
+            margin-top: 10px;
+        }
+
+        .btn-cv:hover {
+            background-color: var(--secondary-color);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border: 1px solid #cbd5e0;
+            border-radius: var(--border-radius);
+            font-family: inherit;
+        }
+
+        button {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: var(--primary-color);
+        }
+
+        .map-container {
+            width: 100%;
+            height: 300px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            border: 1px solid #cbd5e0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            font-size: 1.1rem;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Kilian Le Goueze</h1>
+        <p>Étudiant en BUT Informatique — Recherche de Stage / Alternance</p>
+    </header>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>À propos de moi</h2>
+            <div class="about-container">
+                <img class="profile-img" src="photo.png" alt="Photo de Profil de Kilian Le Goueze">
+                <div>
+                    <p>Actuellement étudiant en première année de BUT Informatique à l'Université Polytechnique Hauts-de-France (UPHF), je développe des compétences solides en développement logiciel, gestion de données et automatisation.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Mes Compétences</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Développement</h3>
+                    <ul>
+                        <li>Python & Flask</li>
+                        <li>Java</li>
+                        <li>Programmation Système</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Gestion des données</h3>
+                    <ul>
+                        <li>SQL</li>
+                        <li>Modélisation de bases de données</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Travail en équipe</li>
+                        <li>Autonomie & Rigueur</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Mes Projets Réalisés</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Projet Académique (SAÉ)</h3>
+                    <p>Réalisation de différents projets tout au long de l'année ayant permis d'acquérir de nombreuses compétences dans les différentes formes de programmation et de gestion.</p>
+                </div>
+                <div class="card">
+                    <h3>Scripts d'Automatisation</h3>
+                    <p>Création de scripts Python optimisés pour le traitement, le tri et la sélection automatisée de fichiers de données complexes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Diplômes & Expériences</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Diplômes</h3>
+                    <p><strong>BUT Informatique</strong> (En cours)<br>Université Polytechnique Hauts-de-France | 2025 - Présent</p>
+                    <p style="margin-top: 10px;"><strong>Baccalauréat</strong><br>Obtenu en 2025</p>
+                </div>
+                <div class="card">
+                    <h3>Expériences</h3>
+                    <p><strong>Projets Universitaires Encadrés</strong><br>Stage de découverte en entreprise par le biais familial ayant permis de prendre conscience de différents aspects de la vie professionelle.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="interests">
+            <h2>Mes Centres d'Intérêt</h2>
+            <p>Intéressé par la programmation, notamment dans le domaine des jeux vidéos, ainsi que dans l'animation. Travaille beaucoup sur différentes méthodes d'automatisation et de gestion de temps. </p>
+        </section>
+
+        <section id="contact">
+            <h2>Mon CV & Me Contacter</h2>
+            <a href="https://docs.google.com/document/d/1UFBWG0PO4jNVO1UZRln5o1p5XHtAoC8daGSOyD1zpsE/edit?usp=sharing" class="btn-cv" target="_blank">📄 Consulter mon CV</a>
+
+            <form style="margin-top: 25px;">
+                <div class="form-group">
+                    <label for="name">Nom / Entreprise</label>
+                    <input type="text" id="name" placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse Email</label>
+                    <input type="email" id="email" placeholder="votre@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Votre message..."></textarea>
+                </div>
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+
+        <section id="geo-social">
+            <h2>Où me retrouver</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2543.080182604859!2d3.9663749!3d50.271787!2m3!1f0!2f0!3f0!3m2!1i1024!2i1024!4f13.1!3m3!1m2!1s0x47c23dbd4dfbeec1%3A0xe67c9d7d11ec2672!2sRuelle%20Lenglet%2C%2059600%20Maubeuge!5e0!3m2!1sfr!2sfr!4v1716020000000!5m2!1sfr!2sfr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/kilian-le-goueze-212a41358/" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
